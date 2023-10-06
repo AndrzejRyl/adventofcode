@@ -1,7 +1,7 @@
 from utils.read_file import read_file
 
 
-def day1_1():
+def day1_task1():
     task_input = read_file('inputs/day_1.txt')
 
     max_calories = 0

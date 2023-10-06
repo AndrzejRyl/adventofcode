@@ -1,6 +1,10 @@
-from solutions.day1_1 import day1_1
-from solutions.day1_2 import day1_2
+from solutions.day1.task1 import day1_task1
+from solutions.day1.task2 import day1_task2
+from solutions.day2.task1 import day2_task1
+from solutions.day2.task2 import day2_task2
 
 if __name__ == '__main__':
-    print("Day 1, task 1 answer: %s" % day1_1())
-    print("Day 1, task 2 answer: %s" % day1_2())
+    print("Day 1, task 1 answer: %s" % day1_task1())
+    print("Day 1, task 2 answer: %s" % day1_task2())
+    print("Day 2, task 1 answer: %s" % day2_task1())
+    print("Day 2, task 2 answer: %s" % day2_task2())
