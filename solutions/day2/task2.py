@@ -3,7 +3,7 @@ from utils.read_file import read_file
 
 
 def day2_task2():
-    task_input = read_file('inputs/day_2.txt')
+    task_input = read_file('inputs/day2.txt')
 
     score = 0
     for line in task_input.split("\n"):

@@ -11,7 +11,7 @@ def update_max_calories(max_calories, current_calories):
 
 
 def day1_task2():
-    task_input = read_file('inputs/day_1.txt')
+    task_input = read_file('inputs/day1.txt')
 
     max_calories = [0, 0, 0]
     current_calories = 0
